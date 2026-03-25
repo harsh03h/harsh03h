@@ -15,7 +15,7 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 # 💫 About Me:
-CAMPUS AMBASSADOR @PW | B.Tech CSE ’27 | APJ Abdul Kalam Technical University  | Tech Enthusiast | Python | Web Developer
+CAMPUS AMBASSADOR @PW | B.Tech CSE ’27 | APJ Abdul Kalam Technical University  | Tech Enthusiast | Python | Web Developer | Cyber Security
 
 
 ## 🌐 Socials:
