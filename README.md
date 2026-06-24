@@ -15,7 +15,7 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 # 💫 About Me:
-CAMPUS AMBASSADOR @PW | B.Tech CSE ’27 | Tech Enthusiast | Python | Web Developer | Cyber Security
+CAMPUS AMBASSADOR @PW | SA @GOOGLE B.Tech CSE ’27 | Tech Enthusiast | Python | Web Developer | Cyber Security
 
 
 ## 🌐 Socials:
